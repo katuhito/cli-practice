@@ -1,0 +1,8 @@
+2026-01-15 00:01:02 ERROR Failed to connect to external API: timeout
+2026-01-15 00:13:47 ERROR Data conversion failed: invalid format
+2026-01-15 00:14:01 ERROR Data conversion failed: invalid format
+2026-01-15 00:14:03 ERROR Data conversion failed: null pointer
+2026-01-15 01:45:02 error disk usage exceeded 80%
+2026-01-15 13:01:12 ERROR Database query timeout: 5000ms
+2026-01-15 13:02:34 ERROR Database query timeout: 5000ms
+2026-01-15 13:02:55 ERROR Database query timeout: 5000ms
